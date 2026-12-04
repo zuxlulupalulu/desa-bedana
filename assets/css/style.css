@@ -1,0 +1,682 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #243247;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+
+.header {
+    background: #B9D9F5;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 38px;
+}
+
+.logo h2 {
+    color: #173d70;
+    font-size: 21px;
+}
+
+.logo p {
+    font-size: 11px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 0;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: white;
+    border-bottom: 3px solid #1764c0;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: #1764c0;
+    color: white;
+    padding: 8px 12px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* BERANDA */
+
+.hero {
+    min-height: 350px;
+    background:
+    linear-gradient(rgba(0,0,0,0.40),rgba(0,0,0,0.40)),
+    url("/assets/images/desa.jpg")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.welcome {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 5px 0;
+}
+
+.hero-content > p:not(.welcome) {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #1764c0;
+    color: white;
+    text-decoration: none;
+    padding: 11px 22px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover,
+.btn-small:hover {
+    background: #104783;
+}
+
+/* MENU BERANDA */
+
+.quick-menu {
+    max-width: 1150px;
+    margin: 30px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.quick-card {
+    text-align: center;
+    padding: 25px 15px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+    text-decoration: none;
+    color: #243247;
+    transition: 0.3s;
+}
+
+.quick-card:hover {
+    transform: translateY(-5px);
+}
+
+.quick-card div {
+    font-size: 35px;
+}
+
+.quick-card h3 {
+    color: #1764c0;
+    margin: 8px 0;
+}
+
+.quick-card p {
+    font-size: 13px;
+}
+
+/* JUDUL SECTION */
+
+.section {
+    max-width: 1150px;
+    margin: 55px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-title h2 {
+    font-size: 30px;
+    color: #173d70;
+}
+
+.section-title p {
+    color: #777;
+}
+
+/* GAMBAR BERANDA */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.image-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.image-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.image-card h3 {
+    padding: 15px;
+    color: #173d70;
+}
+
+.center {
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* BANNER HALAMAN */
+
+.page-banner {
+    min-height: 190px;
+    background:
+    linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+    url("/assets/images/banner-profil.jpeg")
+    center/cover;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.page-banner h1 {
+    font-size: 38px;
+}
+
+/* PROFIL */
+
+.profile-section {
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.profile-text h2 {
+    color: #173d70;
+    margin-bottom: 15px;
+}
+
+.profile-text h3 {
+    margin-top: 15px;
+    color: #1764c0;
+}
+
+.profile-text p {
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.profile-text ul {
+    padding-left: 22px;
+}
+
+/* BERITA */
+
+.news-section {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.news-card {
+    display: flex;
+    background: white;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.news-card img {
+    width: 230px;
+    min-height: 190px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+.date {
+    font-size: 12px;
+    color: #1764c0;
+}
+
+.news-content h3 {
+    margin: 5px 0;
+    color: #173d70;
+}
+
+.news-content p {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.btn-small {
+    display: inline-block;
+    background: #1764c0;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* POTENSI DESA */
+
+.potential-banner {
+    min-height: 300px;
+    background:
+    linear-gradient(rgba(0,0,0,0.42),rgba(0,0,0,0.42)),
+    url("/assets/images/banner-potensi.jpeg")
+    center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.potential-banner h1 {
+    font-size: 43px;
+    margin-bottom: 10px;
+}
+
+.potential-banner p {
+    font-size: 17px;
+}
+
+.potential-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.potential-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.09);
+    transition: 0.3s;
+}
+
+.potential-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 9px 22px rgba(0,0,0,0.15);
+}
+
+.potential-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.potential-info {
+    padding: 20px;
+}
+
+.potential-info span {
+    color: #26834b;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.potential-info h3 {
+    color: #173d70;
+    margin: 8px 0;
+    font-size: 20px;
+}
+
+.potential-info p {
+    color: #666;
+    font-size: 14px;
+}
+
+.potential-callout {
+    background: #e7f3e9;
+    padding: 45px 20px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.potential-callout h2 {
+    color: #205c38;
+    margin-bottom: 10px;
+}
+
+.potential-callout p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* KONTAK */
+
+.contact-section {
+    max-width: 1100px;
+    margin: 45px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+.contact-info,
+.contact-form {
+    background: white;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.contact-info h2,
+.contact-form h2 {
+    color: #173d70;
+    margin-bottom: 20px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.contact-item span {
+    font-size: 25px;
+}
+
+.contact-item h3 {
+    font-size: 16px;
+}
+
+.contact-item p {
+    font-size: 14px;
+    color: #666;
+}
+
+.social {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.social a {
+    width: 38px;
+    height: 38px;
+    background: #1764c0;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-family: Arial;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+}
+
+.message {
+    background: #e1f4e6;
+    color: #205c38;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+/* FOOTER */
+
+.footer {
+    background: #87CEEB;
+    color: #173D70;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.footer-content {
+    background: #87CEEB;
+    padding: 30px 20px;
+}
+
+.footer-content h3 {
+    color: #173D70;
+}
+
+.footer-content p {
+    font-size: 14px;
+    color: #173D70;
+}
+
+/* COPYRIGHT */
+
+.copyright {
+    background: #B9D9F5;
+    color: white;
+    padding: 15px;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* RESPONSIVE HP */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 20px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 350px;
+        padding: 35px 25px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .quick-menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-section {
+        grid-template-columns: 1fr;
+    }
+
+    .potential-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+    .news-card {
+        flex-direction: column;
+    }
+
+    .news-card img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .potential-banner h1 {
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .potential-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-menu {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .logo h2 {
+        font-size: 17px;
+    }
+
+    .logo p {
+        font-size: 10px;
+    }
+}
+
+/* BANNER PROFIL */
+.profile-banner {
+    background:
+    linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url("/assets/images/banner-profil.jpeg") center/cover no-repeat;
+}
+
+/* BANNER BERITA */
+.news-banner {
+    background:
+    linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url("/assets/images/banner-berita.jpeg") center/cover no-repeat;
+}
+/* BANNER POTENSI DESA */
+
+.potential-banner {
+    min-height: 300px;
+    background:
+    linear-gradient(rgba(0,0,0,0.35),rgba(0,0,0,0.35)),
+    url("/assets/images/banner-potensi.jpeg") center/cover no-repeat;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.potential-banner h1 {
+    font-size: 43px;
+    margin-bottom: 10px;
+}
+
+.potential-banner p {
+    font-size: 17px;
+}
+
+/* BANNER KONTAK */
+.contact-banner {
+    background:
+    linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url("/assets/images/desa.jpg") center/cover no-repeat;
+}
